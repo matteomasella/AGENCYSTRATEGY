@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGENCY INTELLIGENCE | 2emme Re and Consulting Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="laser-scanner" class="laser-scanner"></div>
+    
+    <nav class="top-nav glass">
+        <div class="logo">2EMME <span>INTEL</span></div>
+        <ul class="nav-links">
+            <li class="nav-item active" onclick="location.reload()"><i data-lucide="layout-grid"></i> DASHBOARD</li>
+            <li class="nav-item" onclick="triggerGlobalScan()"><i data-lucide="scan"></i> AI GLOBAL SCAN</li>
+        </ul>
+        <div class="legal-tag">© 2emme Re and Consulting - Confidential Access</div>
+    </nav>
+
+    <main class="full-viewport">
+        <section id="home-view">
+            <div id="clientGrid" class="client-grid"></div>
+        </section>
+
+        <section id="detail-view" class="hidden">
+            <div class="detail-wrapper glass">
+                <div class="action-bar">
+                    <button class="btn-back" onclick="closeDetail()">← TORNA ALLA DASHBOARD</button>
+                    <div class="legal-notice">PROPRIETÀ RISERVATA 2EMME RE AND CONSULTING</div>
+                </div>
+                
+                <div class="detail-content">
+                    <div id="anagrafica-container" class="glass-sub header-box"></div>
+                    
+                    <div class="main-stats-row">
+                        <div class="chart-container glass-sub">
+                            <h4 class="label-primary">PERFORMANCE TREND (ROAS)</h4>
+                            <div class="canvas-wrapper"><canvas id="financialChart"></canvas></div>
+                        </div>
+                        <div id="metrics-grid" class="metrics-grid"></div>
+                    </div>
+
+                    <div class="strategic-row">
+                        <div id="vision-target-box" class="glass-sub"></div>
+                        <div id="synergy-output" class="glass-sub synergy-box">
+                            <h4 class="label-primary">STRATEGIC SYNERGY SCANNER</h4>
+                            <div id="scan-placeholder" class="scan-placeholder">
+                                <p>Analisi sinergica non avviata.</p>
+                                <button class="btn-scan" onclick="runStrategicMatch()"><i data-lucide="zap"></i> AVVIA AI SCAN STRATEGICO</button>
+                            </div>
+                            <div id="local-laser" class="local-laser"></div>
+                            <div id="match-results-container"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
